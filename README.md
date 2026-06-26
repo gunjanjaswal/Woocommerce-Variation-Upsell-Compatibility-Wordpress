@@ -1,81 +1,118 @@
-# WooCommerce Variation Upsell Compatibility
+<div align="center">
 
-A WordPress plugin that ensures compatibility between WooCommerce Variation Swatches and WooCommerce Checkout Upsell Funnel plugins, with support for both standard and RTL sites (including specialized Hebrew RTL support).
+# 🛒 WooCommerce Variation Upsell Compatibility
 
-## Description
+### Make Variation Swatches and Checkout Upsell Funnel play nicely — RTL &amp; Hebrew included
 
-This plugin addresses compatibility issues between WooCommerce Variation Swatches and WooCommerce Checkout Upsell Funnel plugins, focusing on:
+[![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759b?logo=wordpress&logoColor=white)](https://wordpress.org)
+[![WooCommerce](https://img.shields.io/badge/WooCommerce-4.0%2B-96588a?logo=woocommerce&logoColor=white)](https://woocommerce.com)
+[![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4?logo=php&logoColor=white)](https://www.php.net)
+[![Version](https://img.shields.io/badge/version-1.0.8-blue)](https://github.com/gunjanjaswal/Woocommerce-Variation-Upsell-Compatibility-Wordpress/releases)
+[![License](https://img.shields.io/badge/License-GPL--2.0%2B-success)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![RTL](https://img.shields.io/badge/RTL-Hebrew%20ready-orange)](#-hebrew--rtl-support)
+[![Author](https://img.shields.io/badge/by-Gunjan%20Jaswal-9333ea)](https://www.gunjanjaswal.me)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gunjanjaswal)
 
-- Ensuring variation selection works properly in upsell popups for all sites
-- Fixing add-to-cart functionality for variation products in upsell popups
-- Handling special popup structures with radio-based variation swatches
-- Fixing RTL layout issues, with specialized support for Hebrew sites
+</div>
 
-## Features
+---
 
-- **Universal Compatibility**: Works on both standard and RTL sites
-- **Dynamic Popup Detection**: Uses MutationObserver to detect and fix dynamically added popups
-- **Variation Selection Fix**: Ensures all types of variation swatches (radio, button, color, image) work correctly in upsell popups
-- **Add-to-Cart Fix**: Fixes add-to-cart functionality for variation products in upsell popups
-- **Special Popup Structure Support**: Handles unique popup structures with radio-based variation swatches
-- **Hebrew RTL Support**: Specialized fixes for Hebrew RTL WooCommerce sites
+A WordPress plugin that fixes the compatibility gaps between **WooCommerce Variation Swatches** and the **WooCommerce Checkout Upsell Funnel**, so variation products work correctly inside upsell popups — on standard *and* RTL stores, with dedicated Hebrew RTL handling.
 
-## Requirements
+## 📑 Table of Contents
 
-- WordPress 5.0+
-- WooCommerce 4.0+
-- WooCommerce Variation Swatches (Pro)
-- WooCommerce Checkout Upsell Funnel
+- [The Problem](#-the-problem)
+- [Features](#-features)
+- [Requirements](#-requirements)
+- [Installation](#-installation)
+- [How It Works](#-how-it-works)
+- [Hebrew / RTL Support](#-hebrew--rtl-support)
+- [Troubleshooting](#-troubleshooting)
+- [Changelog](#-changelog)
+- [License](#-license)
+- [Support](#-support)
 
-## Installation
+## ❗ The Problem
 
-1. Upload the `variation-upsell-compatibility` folder to the `/wp-content/plugins/` directory
-2. Activate the plugin through the 'Plugins' menu in WordPress
-3. No additional configuration needed - the plugin works automatically
+When a store uses variation swatches (radio / button / color / image) and an upsell funnel at checkout, the swatch selection and add-to-cart logic often break **inside the upsell popup** — customers can't pick a variation or add the product. On RTL stores (notably Hebrew), the layout and click handling break further. This plugin patches both.
 
-## How It Works
+## ✨ Features
 
-The plugin automatically detects when both WooCommerce Variation Swatches and WooCommerce Checkout Upsell Funnel are active, and injects the necessary JavaScript fixes to ensure they work together properly on all sites.
+| | Feature | Description |
+|---|---|---|
+| 🌍 | **Universal Compatibility** | Works on both standard (LTR) and RTL stores. |
+| 🔭 | **Dynamic Popup Detection** | Uses a `MutationObserver` to catch and fix popups added on the fly. |
+| 🎛️ | **Variation Selection Fix** | All swatch types — radio, button, color, image — select correctly in upsell popups. |
+| 🛒 | **Add-to-Cart Fix** | Restores add-to-cart for variation products inside upsells. |
+| 🧩 | **Special Popup Structures** | Handles unusual radio-based variation swatch markup. |
+| 🇮🇱 | **Hebrew RTL Support** | Specialized fixes for Hebrew right-to-left WooCommerce stores. |
+
+## 📋 Requirements
+
+- WordPress **5.0+**
+- WooCommerce **4.0+** (tested up to 8.0)
+- PHP **7.0+**
+- WooCommerce **Variation Swatches** (Pro)
+- WooCommerce **Checkout Upsell Funnel**
+
+## 🚀 Installation
+
+1. Upload the `variation-upsell-compatibility` folder to `/wp-content/plugins/`.
+2. Activate the plugin from the **Plugins** menu in WordPress.
+3. Done — there's nothing to configure. The plugin works automatically when both required plugins are active.
+
+## ⚙️ How It Works
+
+The plugin detects when both **Variation Swatches** and **Checkout Upsell Funnel** are active, then injects targeted JavaScript fixes so they cooperate inside upsell popups.
 
 Key components:
-- `variation-upsell-fix.js`: General compatibility fixes for variation upsells on all sites
-- `hebrew-rtl-fix.js`: Additional specialized fixes for Hebrew RTL sites with support for all variation swatch types (radio, button, color, image)
 
-### Hebrew RTL Support Details
+- **`js/variation-upsell-fix.js`** — general compatibility fixes for variation upsells on all stores.
+- **`js/hebrew-rtl-fix.js`** — specialized fixes for Hebrew RTL stores, covering every swatch type.
 
-The Hebrew RTL fix provides specialized support for:
+## 🇮🇱 Hebrew / RTL Support
 
-- **Radio Button Swatches**: Ensures radio inputs are visible and properly selectable
-- **Button Swatches**: Fixes selection state and click handling
-- **Color Swatches**: Ensures proper selection and visual feedback
-- **Image Swatches**: Maintains proper selection state and click handling
-- **Select Dropdowns**: Properly updates hidden select elements
+The Hebrew RTL fix provides dedicated handling for:
 
-All variation types benefit from optimized click handling and immediate visual feedback, ensuring a smooth user experience in Hebrew RTL environments.
+- **Radio Button Swatches** — keeps radio inputs visible and selectable.
+- **Button Swatches** — fixes selection state and click handling.
+- **Color Swatches** — restores selection and visual feedback.
+- **Image Swatches** — maintains selection state and click handling.
+- **Select Dropdowns** — correctly updates the hidden `<select>` elements.
 
-## Troubleshooting
+Every variation type gets optimized click handling and immediate visual feedback for a smooth RTL checkout experience.
 
-If you encounter issues:
+## 🩺 Troubleshooting
 
-1. Check browser console for any JavaScript errors
-2. Ensure both required plugins are active and updated to the latest version
-3. Verify that your theme is compatible with WooCommerce
+1. Open your browser console and check for JavaScript errors.
+2. Confirm both required plugins are active and updated to their latest versions.
+3. Verify your theme is WooCommerce-compatible.
 
-## Changelog
-
-### 1.0.0
-- Initial release
+## 📝 Changelog
 
 ### 1.0.8
-- Fixed critical syntax error in Hebrew RTL fix script
-- Improved MutationObserver setup with proper error handling
-- Enhanced product ID detection in dynamic upsell popups
-- Added support for special popup structures with radio-based variation swatches
+- Fixed a critical syntax error in the Hebrew RTL fix script.
+- Improved `MutationObserver` setup with proper error handling.
+- Enhanced product-ID detection in dynamic upsell popups.
+- Added support for special popup structures with radio-based variation swatches.
 
-## License
+### 1.0.0
+- Initial release.
 
-This plugin is licensed under the GPL v2 or later.
+## 📄 License
 
-## Credits
+Licensed under the **GPL v2 or later** — see [gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html).
 
-Developed to solve compatibility issues between popular WooCommerce extensions.
+## 👨‍💻 Author
+
+**Gunjan Jaswal** — [www.gunjanjaswal.me](https://www.gunjanjaswal.me) — [hello@gunjanjaswal.me](mailto:hello@gunjanjaswal.me)
+
+## ☕ Support
+
+If this plugin saved your checkout flow, consider supporting development on Ko-fi:
+
+<div align="center">
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/gunjanjaswal)
+
+</div>
