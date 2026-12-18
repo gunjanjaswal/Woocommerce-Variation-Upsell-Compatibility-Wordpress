@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Variation Upsell Compatibility Fix
  * Description: Fixes compatibility issues between WooCommerce Variation Swatches Pro and Checkout Upsell Funnel
- * Version: 1.0.8
+ * Version: 1.0.9
  * Author: Gunjan Jaswaal
  * Author URI: https://gunjanjaswal.me
  * Text Domain: variation-upsell-compatibility
@@ -317,7 +317,7 @@ class Variation_Upsell_Compatibility {
             $this->debug = true;
             
             // Add inline script to control debug mode - do this first so all scripts can use it
-            wp_register_script('variation-upsell-debug-config', '', array(), '1.0.8', true);
+            wp_register_script('variation-upsell-debug-config', '', array(), '1.0.9', true);
             wp_enqueue_script('variation-upsell-debug-config');
             wp_add_inline_script('variation-upsell-debug-config', 'var variationUpsellDebug = true;', 'before');
             
@@ -326,7 +326,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-simple-fix',
                 plugin_dir_url(__FILE__) . 'js/simple-checkout-fix.js',
                 array('jquery'),
-                '1.0.8',
+                '1.0.9',
                 false // Load in header to ensure it's available as early as possible
             );
             
@@ -335,7 +335,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-direct-inline-fix',
                 plugin_dir_url(__FILE__) . 'js/direct-inline-fix.js',
                 array('jquery'),
-                '1.0.8',
+                '1.0.9',
                 false // Load in header to ensure it's available as early as possible
             );
             // Then load the checkout-specific upsell fix
@@ -343,7 +343,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-checkout-fix',
                 plugin_dir_url(__FILE__) . 'js/checkout-upsell-fix.js',
                 array('jquery', 'variation-upsell-direct-inline-fix'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -352,7 +352,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-direct-vi-wcuf-fix',
                 plugin_dir_url(__FILE__) . 'js/direct-vi-wcuf-fix.js',
                 array('jquery', 'variation-upsell-checkout-fix'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -361,7 +361,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-debug-console',
                 plugin_dir_url(__FILE__) . 'js/debug-console.js',
                 array('jquery', 'variation-upsell-debug-config'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -370,7 +370,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-diagnostic',
                 plugin_dir_url(__FILE__) . 'js/diagnostic.js',
                 array('jquery', 'variation-upsell-debug-console'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -379,7 +379,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-vi-wcuf-fix',
                 plugin_dir_url(__FILE__) . 'js/vi-wcuf-fix.js',
                 array('jquery', 'variation-upsell-direct-vi-wcuf-fix'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -389,7 +389,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-hebrew-rtl-fix-backup',
                 plugin_dir_url(__FILE__) . 'js/hebrew-rtl-fix.js',
                 array('jquery'),
-                '1.0.8',
+                '1.0.9',
                 false // Load in header to ensure it's available early
             );
             
@@ -432,7 +432,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-direct-fix',
                 plugin_dir_url(__FILE__) . 'js/direct-fix.js',
                 array('jquery', 'variation-upsell-hebrew-rtl-fix'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -441,7 +441,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-nuclear-fix',
                 plugin_dir_url(__FILE__) . 'js/nuclear-fix.js',
                 array('jquery', 'variation-upsell-direct-fix'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             
@@ -450,7 +450,7 @@ class Variation_Upsell_Compatibility {
                 'variation-upsell-fix',
                 plugin_dir_url(__FILE__) . 'js/variation-upsell-fix-enhanced.js',
                 array('jquery', 'variation-upsell-nuclear-fix'),
-                '1.0.8',
+                '1.0.9',
                 true
             );
             

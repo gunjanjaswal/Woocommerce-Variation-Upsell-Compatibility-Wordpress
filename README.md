@@ -7,7 +7,7 @@
 [![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759b?logo=wordpress&logoColor=white)](https://wordpress.org)
 [![WooCommerce](https://img.shields.io/badge/WooCommerce-4.0%2B-96588a?logo=woocommerce&logoColor=white)](https://woocommerce.com)
 [![PHP](https://img.shields.io/badge/PHP-7.0%2B-777bb4?logo=php&logoColor=white)](https://www.php.net)
-[![Version](https://img.shields.io/badge/version-1.0.8-blue)](https://github.com/gunjanjaswal/Woocommerce-Variation-Upsell-Compatibility-Wordpress/releases)
+[![Version](https://img.shields.io/badge/version-1.0.9-blue)](https://github.com/gunjanjaswal/Woocommerce-Variation-Upsell-Compatibility-Wordpress/releases)
 [![License](https://img.shields.io/badge/License-GPL--2.0%2B-success)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![RTL](https://img.shields.io/badge/RTL-Hebrew%20ready-orange)](#-hebrew--rtl-support)
 [![Author](https://img.shields.io/badge/by-Gunjan%20Jaswal-9333ea)](https://www.gunjanjaswal.me)
@@ -89,6 +89,9 @@ Every variation type gets optimized click handling and immediate visual feedback
 3. Verify your theme is WooCommerce-compatible.
 
 ## 📝 Changelog
+
+### 1.0.9
+- Fixed the "How it works" link in the README's table of contents. No plugin changes.
 
 ### 1.0.8
 - Fixed a critical syntax error in the Hebrew RTL fix script.
