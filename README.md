@@ -25,7 +25,7 @@ A WordPress plugin that fixes the compatibility gaps between **WooCommerce Varia
 - [Features](#-features)
 - [Requirements](#-requirements)
 - [Installation](#-installation)
-- [How It Works](#-how-it-works)
+- [How It Works](#%EF%B8%8F-how-it-works)
 - [Hebrew / RTL Support](#-hebrew--rtl-support)
 - [Troubleshooting](#-troubleshooting)
 - [Changelog](#-changelog)
