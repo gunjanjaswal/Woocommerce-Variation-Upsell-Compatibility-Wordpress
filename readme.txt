@@ -52,10 +52,25 @@ No, the plugin only loads its script when both required plugins are active and o
 
 == Changelog ==
 
+= 1.0.9 =
+* Fixed a contents link in the GitHub README. No plugin changes.
+
+= 1.0.8 =
+* Fixed a critical syntax error in the Hebrew RTL fix script.
+* Improved MutationObserver setup with proper error handling.
+* Better product ID detection in dynamic upsell popups.
+* Support for popups that use radio-based variation swatches.
+
 = 1.0.0 =
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.0.9 =
+Docs-only release with no plugin changes.
+
+= 1.0.8 =
+Fixes a syntax error in the Hebrew RTL script and improves upsell popup detection. Recommended.
 
 = 1.0.0 =
 Initial release
