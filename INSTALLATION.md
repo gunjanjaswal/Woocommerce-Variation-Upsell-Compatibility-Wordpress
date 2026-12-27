@@ -37,4 +37,4 @@ If you're still experiencing issues:
 
 ## Support
 
-If you need assistance with this plugin, please contact Gunjan Jaswaal at hello@gunjanjaswal.me
+If you need assistance with this plugin, please contact Gunjan Jaswal at hello@gunjanjaswal.me

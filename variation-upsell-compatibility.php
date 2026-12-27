@@ -3,7 +3,7 @@
  * Plugin Name: Variation Upsell Compatibility Fix
  * Description: Fixes compatibility issues between WooCommerce Variation Swatches Pro and Checkout Upsell Funnel
  * Version: 1.0.9
- * Author: Gunjan Jaswaal
+ * Author: Gunjan Jaswal
  * Author URI: https://gunjanjaswal.me
  * Text Domain: variation-upsell-compatibility
  * Domain Path: /languages
