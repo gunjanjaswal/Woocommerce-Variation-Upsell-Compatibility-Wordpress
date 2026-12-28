@@ -61,21 +61,6 @@ jQuery(document).ready(function($) {
         }
     }
     
-    // Check if we're on the checkout page
-    function isCheckoutPage() {
-        return $('body').hasClass('woocommerce-checkout') || 
-               window.location.href.indexOf('checkout') > -1 ||
-               $('.woocommerce-checkout').length > 0;
-    }
-    
-    // Only run on checkout page
-    if (!isCheckoutPage()) {
-        debugLog('Not on checkout page, skipping');
-        return;
-    }
-    
-    debugLog('Checkout page detected, initializing fix');
-    
     // Function to find product ID from various sources
     function findProductId($container) {
         // Try to find from data attribute
