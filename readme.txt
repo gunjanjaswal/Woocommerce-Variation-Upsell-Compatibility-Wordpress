@@ -3,7 +3,7 @@ Contributors: gunjanjaswal
 Tags: woocommerce, variation swatches, upsell, compatibility
 Requires at least: 5.0
 Tested up to: 6.4
-Stable tag: 1.0.9
+Stable tag: 1.0.10
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -52,6 +52,10 @@ No, the plugin only loads its script when both required plugins are active and o
 
 == Changelog ==
 
+= 1.0.10 =
+* Fix: one click on Add to cart in an upsell popup could send several requests, some for the wrong product. It now sends one.
+* Removed the duplicate scripts that caused it.
+
 = 1.0.9 =
 * Fixed a contents link in the GitHub README. No plugin changes.
 
@@ -65,6 +69,9 @@ No, the plugin only loads its script when both required plugins are active and o
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.0.10 =
+Stops one click adding an upsell product several times.
 
 = 1.0.9 =
 Docs-only release with no plugin changes.
